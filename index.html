@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Malak's Cafe</title>
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body class="font-serif bg-white text-gray-800 dark:bg-gray-900 dark:text-gray-100">
+
+<section class="bg-[url('shoeib-abolhassani-JXEzhndND7I-unsplash.jpg')] relative bg-cover bg-center min-h-screen">
+
+<div class="absolute inset-0 bg-white/5 dark:bg-black/5 backdrop-blur-sm"></div>
+
+<div class="relative z-10">
+
+<!-- Navbar -->
+<header class="flex items-center justify-between px-6 md:px-10 py-6">
+
+<div class="text-2xl font-bold text-white">
+<span class="text-amber-900">M</span>ALAK's Cafe</div>
+
+<!-- Menu Button (Mobile) -->
+<button id="menuBtn" class="md:hidden text-white text-2xl">
+<i class="fa-solid fa-bars"></i>
+</button>
+
+<!-- Links -->
+<nav id="navMenu" class="hidden md:flex">
+<ul class="flex flex-col md:flex-row gap-6 text-sm text-gray-700 dark:text-gray-300 
+absolute md:static top-20 left-0 w-full md:w-auto bg-white md:bg-transparent p-6 md:p-0 shadow md:shadow-none">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="shop.html">Menu</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+</nav>
+
+<!-- Dark Mode -->
+<label class="hidden md:flex items-center cursor-pointer">
+<input type="checkbox" id="darkToggle" class="sr-only peer">
+
+<div class="relative w-11 h-6 bg-gray-200 rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-blue-600"></div>
+</label>
+
+</header>
+
+<!-- Hero -->
+<div class="flex flex-col-reverse md:flex-row items-center justify-between px-6 md:px-20 py-16">
+
+<!-- Text -->
+<div class="max-w-xl space-y-6 animate-fadeIn">
+<h1 class="text-4xl md:text-5xl font-bold text-gray-800 dark:text-white">Welcome <br> to MALAK's <span class="text-amber-900">Cafe</span></h1>
+
+<p class="text-amber-900 dark:text-gray-300">Best Coffee & Sweets Made With Love ☕💖</p>
+
+<a href="shop.html" class="custom-btn" >Explore Menu</a></div>
+
+<!-- Image -->
+<div class="animate-fadeIn">
+<img src="images.jpg" class="w-80 rounded-lg shadow-lg">
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- Animation -->
+<style>
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+.animate-fadeIn {
+    animation: 1s ease-in-out;
+}
+</style>
+
+<!-- JavaScript -->
+<script>
+
+// Mobile Menu
+const menuBtn = document.getElementById("menuBtn");
+const navMenu = document.getElementById("navMenu");
+
+menuBtn.addEventListener("click", () => {
+    navMenu.classList.toggle("hidden");
+});
+
+// Dark Mode
+const toggle = document.getElementById("darkToggle");
+
+toggle.addEventListener("change", function () {
+    document.documentElement.classList.toggle("dark");
+});
+
+</script>
+
+</body>
+</html>

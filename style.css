@@ -1,0 +1,184 @@
+/* General */
+body {
+    font-family: 'Georgia', serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff3d;
+    color: #333;
+    transition:all 0.2s, color 0.2s;
+}
+
+/* Dark Mode */
+body.dark {
+    background-color: #111827;
+    color: #5352511f;
+}
+
+/* Navbar */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2.5rem;
+}
+
+header a {
+    text-decoration: none;
+    color: #333;
+    transition: color 0.3s;
+}
+
+header a:hover {
+    color: #5c311e;
+}
+
+/* Mobile Menu */
+#navMenu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#navMenu li {
+    margin: 0.5rem 0;
+}
+
+@media(min-width: 768px){
+    #navMenu ul {
+        display: flex;
+        gap: 1.5rem;
+    }
+    #navMenu li {
+        margin: 0;
+    }
+}
+
+/* Hero Section */
+section {
+    position: relative;
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+}
+
+
+section.dark::after {
+    background-color: rgb(0, 0, 0);
+}
+
+/* Hero Text */
+h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+p {
+    font-size: 1.25rem;
+    color: #6b4526;
+}
+
+a.button {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background-color: #94570c;
+    color: rgb(83, 31, 31);
+    border-radius: 0.5rem;
+    transition:  0.3s;
+}
+
+a.button:hover {
+    background-color: #461d02;
+}
+
+/* Hero Image */
+.hero-image img {
+    border-radius: 1rem;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    max-width: 100%;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(10px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+    animation : 1s ease-in-out;
+}
+
+/* Dark Mode Toggle */
+input[type="checkbox"].peer {
+    display: none;
+}
+
+input[type="checkbox"].peer + div {
+    position: relative;
+    width: 2.75rem;
+    height: 1.5rem;
+    background-color: #d1d5db;
+    border-radius: 9999px;
+    transition: 0.3s;
+}
+
+input[type="checkbox"].peer + div::after {
+    content: '';
+    position: absolute;
+    top: 0.125rem;
+    left: 0.125rem;
+    width: 1.25rem;
+    height: 1.25rem;
+    background-color: white;
+    border-radius: 50%;
+    transition:0.2s;
+}
+
+input[type="checkbox"].peer:checked + div {
+    background-color: #754f35;
+}
+
+input[type="checkbox"].peer:checked + div::after {
+    transform: translateX(1.25rem);
+}
+
+/* Inputs and Textarea */
+input, textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    margin-top: 0.75rem;
+    border-radius: 0.75rem;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    transition:  0.3s, 0.3s;
+}
+
+/* All buttons & links styled like buttons */
+/* All buttons & links styled like buttons */
+.custom-btn, button, .btn {
+    display: inline-block;
+    padding: 0.5rem 1.2rem; /* تقريبا px-5 py-2 */
+    background-color: #b45309; /* قريب من bg-amber-700 */
+    color: white;
+    border-radius: 0.5rem; /* مثل rounded-md */
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+    cursor: pointer;
+    border: none;
+    text-align: center;
+}
+
+/* Hover effect */
+.custom-btn:hover, button:hover, .btn:hover {
+    background-color: #634108; /* قريب من bg-amber-500 */
+    transform: translateY(-2px);
+}
+
+/* Dark Mode */
+body.dark .custom-btn, body.dark button, body.dark .btn {
+    background-color: #3d2f1f;
+}
+
+body.dark .custom-btn:hover, body.dark button:hover, body.dark .btn:hover {
+    background-color: #241707;
+}
